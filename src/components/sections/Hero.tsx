@@ -1,7 +1,7 @@
 import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
-import { AbstractScene } from "./AbstractScene";
-import { MagneticButton } from "./MagneticButton";
+import { AbstractScene } from "../AbstractScene";
+import { MagneticButton } from "../MagneticButton";
 
 export function Hero() {
   const ref = useRef<HTMLDivElement>(null);
